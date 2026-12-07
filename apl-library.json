@@ -1,0 +1,20 @@
+{
+  "name": "urlcanon",
+  "package": "urlcanon",
+  "version": "1.0.0",
+  "title": "مكتبة urlcanon — مكتبة urlcanon للغة APL للغة APL",
+  "description": "مكتبة urlcanon للغة APL. كلمات عربية للغة APL تلف حزمة urlcanon.",
+  "entry": "urlcanon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "urlcanon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "urlcanon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-urlcanon"
+}
