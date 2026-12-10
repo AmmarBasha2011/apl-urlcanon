@@ -3,7 +3,7 @@
  "package": "urlcanon",
  "version": "1.0.0",
  "title": "مكتبة urlcanon للغة APL",
- "description": "مكتبة urlcanon للغة APL. كلمات عربية للغة APL تلف حزمة urlcanon.",
+ "description": "توحيد صيغ الروابط ومقارنتها بأسماء عربية: المضيفين والقواعد.",
  "entry": "urlcanon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
